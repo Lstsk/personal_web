@@ -2,13 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-export function LocalTime({
-  place,
-  timeZone,
-}: {
-  place: string;
-  timeZone: string;
-}) {
+export function LocalTime({ timeZone }: { timeZone: string }) {
   const [time, setTime] = useState<string | null>(null);
 
   useEffect(() => {
@@ -25,10 +19,5 @@ export function LocalTime({
     return () => clearInterval(id);
   }, [timeZone]);
 
-  return (
-    <span>
-      {place}
-      {time ? ` · ${time}` : ""}
-    </span>
-  );
+  return <span>{time ?? ""}</span>;
 }

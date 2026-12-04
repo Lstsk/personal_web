@@ -11,7 +11,7 @@ const LAST_UPDATED = new Date().toLocaleDateString("en-GB", {
 
 export function SiteFooter() {
   return (
-    <footer className="mt-14 flex flex-wrap items-end justify-between gap-6 border-t pt-7 font-mono text-sm text-muted-foreground">
+    <footer className="mt-14 flex flex-wrap items-end justify-between gap-6 border-t pt-6 text-sm text-muted-foreground">
       <div className="flex flex-col gap-1.5">
         <span className="flex flex-wrap gap-4">
           {DATA.social
@@ -20,13 +20,13 @@ export function SiteFooter() {
               <a
                 key={link.name}
                 href={link.url}
-                className="border-b transition-colors hover:border-primary hover:text-primary"
+                className="transition-colors hover:text-foreground"
               >
                 {link.name}
               </a>
             ))}
         </span>
-        <LocalTime place={DATA.location} timeZone={DATA.timeZone} />
+        <LocalTime timeZone={DATA.timeZone} />
       </div>
       <div className="flex flex-col items-end gap-1.5 text-right">
         <ThemeToggle />
