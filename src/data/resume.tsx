@@ -1,30 +1,20 @@
 export const DATA = {
   name: "Carson Lin",
   url: "https://www.carsonlin.dev",
-  location: "Sunnyvale, CA",
-  timeZone: "America/Los_Angeles",
+  timeZone: "America/New_York",
   description:
-    "CS & Math at Swarthmore College. Building Hermes, researching ML, interning at Tesla.",
+    "CS & Math at Swarthmore College. Machine learning research, formerly Tesla.",
   intro: [
-    "Hi, I'm Carson. I study computer science and mathematics at Swarthmore College, class of 2027.",
-    "This summer I'm writing software at [Tesla](https://www.tesla.com). The rest of my time goes to machine learning research at Swarthmore and to [Hermes](https://tryhermes.dev), an agentic outreach platform I'm building.",
-    "I like compilers, systems that have to answer in milliseconds, and the game of Go — enough that I built a server for it. Before all this: Gnosis Freight, BAE Systems, and Bank of Saipan.",
+    "Hi, I'm Carson. I study computer science and mathematics with an emphasis in statistics at Swarthmore College, class of 2027.",
+    "Last summer I wrote software at [Tesla](https://www.tesla.com). Now my time goes to machine learning research on campus.",
+    "I build the systems that put models to work in production. I care most about the parts that break at scale, and about what it takes to trust an agent with real work.",
   ],
   avatarUrl: "/carson_pixel.webp",
-  // Shown in the "Now" block. Keep it short, update it when it stops being true.
-  now: {
-    updated: "Oct 2026",
-    lines: [
-      { label: "Building", text: "Hermes — triggers that decide when to send" },
-      { label: "Reading", text: "—" },
-      { label: "Playing", text: "9×9 against KataGo" },
-    ],
-  },
   social: [
     { name: "github", url: "https://github.com/Lstsk" },
     { name: "x", url: "https://x.com/lincarson_" },
     { name: "linkedin", url: "https://www.linkedin.com/in/carson-lin/" },
-    { name: "email", url: "mailto:carsonlin322@gmail.com" },
+    { name: "email", url: "mailto:carson2027.lin@gmail.com" },
   ],
 
   work: [
@@ -32,37 +22,43 @@ export const DATA = {
       company: "Tesla",
       href: "https://www.tesla.com",
       title: "Software Engineer Intern",
-      dates: "2026 —",
+      dates: "May — Aug 2026",
+      short:
+        "Built an SRE agent for the edge by turning the team's whole infrastructure into something an agent could reliably use, and that other teams now build their own agents on.",
     },
     {
       company: "Swarthmore College",
       href: "https://www.swarthmore.edu/",
       title: "Undergraduate ML Researcher",
-      dates: "2025 —",
+      dates: "Sep 2025 — Present",
+      short:
+        "Training diffusion models to read insect feeding recordings scored by hand today, in collaboration with USDA and Auburn University.",
     },
     {
       company: "Gnosis Freight",
       href: "https://gnosisfreight.com",
       title: "Software Engineer",
-      dates: "2025",
+      dates: "May — Aug 2025",
+      short:
+        "Taught agent to run freight ops at a 90%+ task success rate, and gave ops teams a platform they have since built 100+ workflows on.",
     },
     {
       company: "BAE Systems",
       href: "https://www.baesystems.com/en-us/home",
       title: "Software Engineer Intern",
-      dates: "2024 — 2025",
-    },
-    {
-      company: "Swarthmore College",
-      href: "https://www.swarthmore.edu/",
-      title: "Teaching Assistant",
-      dates: "2024 —",
+      dates: "May 2024 — May 2025",
+      // Could name the domain here (parts, maintenance, supply chain) if that's
+      // fine to say publicly. "Logistics data" is deliberately vague for now.
+      short:
+        "Wrote the semantic layer compiling non-engineers' clicks into safe SQL, eliminating dashboard request tickets, 50+ built since.",
     },
     {
       company: "Bank of Saipan",
       href: "https://www.bankofsaipan.com/",
       title: "Software Engineer Intern",
-      dates: "2023",
+      dates: "May — Aug 2023",
+      short:
+        "Gave a bank its first production monitoring and infrastructure as code, so failures surfaced in minutes instead of whenever someone noticed.",
     },
   ],
   education: [
@@ -71,13 +67,16 @@ export const DATA = {
       href: "https://www.swarthmore.edu/",
       degree: "B.S. Computer Science & Mathematics",
       dates: "2023 — 2027",
+      gpa: "3.82",
+      short:
+        "Computer systems, data structures and algorithms, algorithms, compilers, networks, machine learning, advanced ML, security in AI.",
     },
   ],
   projects: [
     {
       title: "Hermes",
       href: "https://tryhermes.dev",
-      dates: "2026 —",
+      dates: "2026",
       featured: true,
       short: "Agentic outreach that reads your product data and writes the email.",
       description:
@@ -96,7 +95,7 @@ export const DATA = {
       href: "https://github.com/BinaryRuns/weiqi.com",
       dates: "2024 —",
       featured: true,
-      short: "Real-time online Go — multiplayer, AI review, game analysis.",
+      short: "Real-time online Go with multiplayer, AI review, and game analysis.",
       description:
         "An online Go platform with real-time multiplayer, AI play and post-game analysis.",
       technologies: [
